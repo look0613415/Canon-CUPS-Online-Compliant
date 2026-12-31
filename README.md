@@ -33,7 +33,7 @@ Canon 官方的 `cnijfilter2` 把 4 个闭源库（`libcnbpcnclapicom2` / `libcn
 ## 快速开始
 
 ```bash
-curl -L -o canon.tar.gz https://github.com/<owner>/Canon-CUPS-Online-Compliant/archive/refs/heads/main.tar.gz
+curl -L -o canon.tar.gz https://github.com/look0613415/Canon-CUPS-Online-Compliant/archive/refs/heads/main.tar.gz
 tar -xzf canon.tar.gz && cd Canon-CUPS-Online-Compliant-main
 sudo bash install.sh -i 192.168.1.50 -M G5080        # 先试无驱
 ```
