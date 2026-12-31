@@ -106,3 +106,16 @@ SHA256SUMS                        全量校验和
 - 只取脚本时也可以逐个点开文件用 "Raw / Download" 按钮
 
 装好之后的 `--mirror ustc` 换源逻辑与本仓库能否访问无关。
+## 直接下载（推荐）
+
+不想 clone 就下 Release 资产：
+
+- [Canon-CUPS-Online-Compliant.tar.gz](https://github.com/look0613415/Canon-CUPS-Online-Compliant/releases/download/v1.0.0/Canon-CUPS-Online-Compliant.tar.gz) — 2.1 MB，解包即用
+- [install.sh](https://github.com/look0613415/Canon-CUPS-Online-Compliant/releases/download/v1.0.0/install.sh) — 20 KB，只想取脚本时用
+
+校验：
+
+```bash
+sha256sum Canon-CUPS-Online-Compliant.tar.gz
+# 应为 a064417177cfc40699483856726884c554fa39c7f9e216378e11fd853a8c6169
+```
