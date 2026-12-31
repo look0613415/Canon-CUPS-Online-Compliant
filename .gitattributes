@@ -1,0 +1,8 @@
+# 强制脚本与文本用 LF，避免在 Windows 检出后 bash 报 $'\r': command not found
+* text=auto eol=lf
+*.sh text eol=lf
+*.ppd text eol=lf
+*.md text eol=lf
+LICENSE text eol=lf
+*.txt text eol=lf
+*.tsv text eol=lf

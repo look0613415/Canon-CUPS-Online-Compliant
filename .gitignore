@@ -1,0 +1,14 @@
+# Canon 自备文件，永不入库（含专有库，不得分发）
+vendor/*.deb
+vendor/*.tar.gz
+vendor/**/*.deb
+vendor/**/*.tar.gz
+# 本地构建产物
+*.deb
+*.tar.gz
+!*.tar.gz.placeholder
+build/
+# 编辑器
+.vscode/
+.DS_Store
+*.swp

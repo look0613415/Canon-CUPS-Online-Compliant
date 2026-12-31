@@ -1,0 +1,10 @@
+GPL-2.0-or-later
+
+本仓库中的 install.sh、scripts/build-driver-from-source.sh 及其文档，
+以 GNU General Public License v2.0 或更高版本发布。
+
+完整条文见 LICENSES/GPL-2.txt 与 LICENSES/GPL-3.txt。
+官方地址: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+本仓库不包含任何 Canon 专有二进制文件；ppd/ 目录下的 PPD 为 Canon 以
+GPL-2.0-or-later 发布的文件，随附同一许可。详见 COMPLIANCE.md。
