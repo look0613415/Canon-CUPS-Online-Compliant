@@ -96,3 +96,13 @@ SHA256SUMS                        全量校验和
 ## 免责
 
 不是佳能官方项目。Canon、PIXMA、MAXIFY 是其各自所有者的商标。使用本仓库的脚本前请自行核对你的打印机型号与佳能 EULA。
+
+## 国内网络提示
+
+`raw.githubusercontent.com` 和 `codeload.github.com` 在国内经常超时。如果你的 `curl` 拉不下来归档，可以：
+
+- 用任意 GitHub 镜像前缀访问 `https://github.com/look0613415/Canon-CUPS-Online-Compliant`（例如把归档 URL 前面加代理域名）
+- 或者直接下本地发布包（2.1 MB 的 `Canon-CUPS-Online-Compliant.tar.gz`），内容与仓库一致
+- 只取脚本时也可以逐个点开文件用 "Raw / Download" 按钮
+
+装好之后的 `--mirror ustc` 换源逻辑与本仓库能否访问无关。
